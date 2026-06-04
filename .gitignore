@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.idea/
+
+# Experiment outputs
+coverage/*.txt
+location/*.txt
+
+# Full-size raw datasets are not stored in this repository.
+*.xml
+*.csv
+*.tsv
+*.jsonl
+release-flickr-groupmemberships.txt
